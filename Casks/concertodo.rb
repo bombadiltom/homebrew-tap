@@ -1,6 +1,6 @@
 cask "concertodo" do
-  version "1.3"
-  sha256 "93d40dcba7fd9dcd61c0ed7cc4986f3a1d83210bde0a705bbf3b4c89e863d088"
+  version "1.4"
+  sha256 "fc513d511a822c6c8031927dcfbda9255a6542e01c162032182a2ece350474b8"
 
   url "https://github.com/bombadiltom/concertodo-releases/releases/download/v#{version}/ConcerTodo-#{version}.zip"
   name "ConcerTodo"
