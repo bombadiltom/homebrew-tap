@@ -1,6 +1,6 @@
 cask "claudewatch" do
-  version "1.12"
-  sha256 "ec7fb2ac74a9309c9117c55b5dac54f18c1b290ae1de448d8fa96f5fe6fa3a44"
+  version "1.13"
+  sha256 "94805ed9002b3c254478a74f33f887d766b04a24179218bde7b211959e0dd68e"
 
   url "https://github.com/bombadiltom/ClaudeWatch/releases/download/v#{version}/ClaudeWatch-#{version}.zip"
   name "ClaudeWatch"
