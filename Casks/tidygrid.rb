@@ -1,6 +1,6 @@
 cask "tidygrid" do
-  version "1.3"
-  sha256 "c84acbc6871f708733ab63e9077d0b0a24dacfa415f72375b8417bf9d97e5798"
+  version "1.4"
+  sha256 "b27d5ed7dec146c680adceb1df66938fe13dc0875d9f5b86f4cb457c97b3d4d6"
 
   url "https://github.com/bombadiltom/tidygrid/releases/download/v#{version}/TidyGrid-#{version}.zip"
   name "TidyGrid"
