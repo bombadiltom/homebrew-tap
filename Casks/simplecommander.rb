@@ -1,6 +1,6 @@
 cask "simplecommander" do
-  version "1.0.0"
-  sha256 "e6cc79783070f503718a85c245b6a8c3287117b25e8e015e700c9d27efb7ff08"
+  version "1.0.1"
+  sha256 "a9ea1f194f748c6d5512d5aaf963b36305173ef1f848b47fb5e42f61ef16d201"
 
   url "https://github.com/bombadiltom/simplecommander/releases/download/simplecommander-#{version}/SimpleCommander-#{version}.dmg"
   name "SimpleCommander"
