@@ -1,6 +1,6 @@
 cask "simplecleaner" do
-  version "1.0"
-  sha256 "747b5feee3e87112a97548cb029327752d5081c2908272bf663a06d7807e7153"
+  version "1.1"
+  sha256 "303f384712ef9e180890fe63eb9336087c54d089a2f809042a53f4343f2feb81"
 
   url "https://github.com/bombadiltom/simplecleaner-releases/releases/download/v#{version}/SimpleCleaner-#{version}.zip"
   name "SimpleCleaner"
@@ -12,7 +12,7 @@ cask "simplecleaner" do
     strategy :github_latest
   end
 
-  depends_on macos: :sonoma
+  depends_on macos: :monterey
 
   app "SimpleCleaner.app"
 
